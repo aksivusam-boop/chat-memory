@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chat-memory"
+version = "0.1.0"
+description = "Pluggable conversation memory strategies for chat agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sivu Sam" }]
+keywords = ["llm", "memory", "conversation", "chatbot", "context-window", "anthropic"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["chat_memory*"]
